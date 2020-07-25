@@ -13,11 +13,12 @@ Currently, the mod is not released in any distribution websites (like Curseforge
 About this version of the mod, unfortunately I don't plan to support Forge :/
 
 # Customizing
+Most of the mod's behavior are customizable via the config files, you can also use the graphical interface by pressing ``esc > Mods > Deep Mob Learning > That configuration icon next to the mod title``. There you will have a lots of tabs and options to change, being able to disable features, changing difficulties, exchange rates, grief preventions, etc.
 
-Mod configuration file is not available **yet**, but you can change most of the mod's behavior using [Data Packs](https://minecraft.gamepedia.com/Data_Pack). For instance, this includes:
+You can also change most of the mod's behavior using [Data Packs](https://minecraft.gamepedia.com/Data_Pack). For instance, this includes:
 
 - Changing the Pristine Matters loot
 - Changing mobs in categories
-- Changing customizing the entity count and entity spawn timeout of Trial waves
+- Customizing the entity count and entity spawn timeout of Trial waves
 - Removing Trial recipes for certain categories or tiers
 
