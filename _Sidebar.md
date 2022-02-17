@@ -8,7 +8,7 @@
 
 ### For Developers & Modpack makers
 
-* [Config Location](https://github.com/NathanPB/DeepMobLearning-Refabricated/wiki/Config-Location)
+* [Configuration](https://github.com/NathanPB/DeepMobLearning-Refabricated/wiki/Configuration)
 * [Adding mobs to Data Models](https://github.com/NathanPB/DeepMobLearning-Refabricated/wiki/Adding-mobs-to-Data-Models)
 * [Contributions](https://github.com/NathanPB/DeepMobLearning-Refabricated/wiki/Contributions)
 
